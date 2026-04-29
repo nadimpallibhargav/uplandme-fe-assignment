@@ -84,7 +84,7 @@ export function Navbar() {
                     </Button>
                   </div>
                 ) : (
-                  <Button onClick={() => setIsModalOpen(true)}>
+                    <Button onClick={() => setIsModalOpen(true)} loading={false}>
                     Connect Wallet
                   </Button>
                 )}
